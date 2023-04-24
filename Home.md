@@ -14,10 +14,8 @@ Chakka!はRailsAPIによるバックエンド処理、及びReactによるフロ
 - react 18.2.0
 
 ## サーバー構成
-仮想サーバ：AmazonEC2(Amazon Linux)  
+仮想サーバ：AmazonEC2 Instance-Amazon Linux t2.micro
 Webサーバ: Nginx  
 アプリケーションサーバ: Unicorn  
 RDB: PostgreSQL
-
-以下、　構成図
-https://cacoo.com/diagrams/DQiGSgsB60q9gKJl/203D5
+構成図: https://cacoo.com/diagrams/DQiGSgsB60q9gKJl/203D5
