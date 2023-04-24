@@ -4,9 +4,8 @@ Chakka!はRailsAPIによるバックエンド処理、及びReactによるフロ
 
 ## 仕様書
 [テーブル定義書](https://docs.google.com/spreadsheets/d/1oFG_5OyEvwJp91MWuIzO0uX2eOuSqk97UnWiLhEpstw/edit#gid=2020033787)
-
-[ワイヤーフレーム]
-(https://cacoo.com/diagrams/1RecQjvYicPmsCDN/6B6EA)
+  
+[ワイヤーフレーム](https://cacoo.com/diagrams/1RecQjvYicPmsCDN/6B6EA)
 
 ## 開発言語・ライブラリ・及びツールなど
 - Ruby3.0.1  
@@ -15,3 +14,9 @@ Chakka!はRailsAPIによるバックエンド処理、及びReactによるフロ
 - react 18.2.0
 
 ## サーバー構成
+仮想サーバ：AmazonEC2(Amazon Linux)
+Webサーバ: Nginx
+アプリケーションサーバ: Unicorn
+
+以下、　構成図
+https://cacoo.com/diagrams/DQiGSgsB60q9gKJl/203D5
